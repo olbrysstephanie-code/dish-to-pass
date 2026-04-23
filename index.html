@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dish to Pass - Birthday Party</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎉 Dish to Pass</h1>
+            <p class="subtitle">Birthday Party Sign-Up</p>
+        </header>
+
+        <main>
+            <!-- Add Dish Form -->
+            <section class="form-section">
+                <h2>Add Your Dish</h2>
+                <form id="dishForm">
+                    <div class="form-group">
+                        <label for="name">Your Name:</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            placeholder="Enter your name" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dish">Dish Name:</label>
+                        <input 
+                            type="text" 
+                            id="dish" 
+                            placeholder="e.g., Chocolate Cake, Potato Salad" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Category:</label>
+                        <select id="category" required>
+                            <option value="">Select a category</option>
+                            <option value="appetizer">Appetizer</option>
+                            <option value="main">Main Dish</option>
+                            <option value="side">Side Dish</option>
+                            <option value="dessert">Dessert</option>
+                            <option value="beverage">Beverage</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Add Dish</button>
+                </form>
+            </section>
+
+            <!-- Dishes List -->
+            <section class="list-section">
+                <h2>What Everyone is Bringing</h2>
+                <div id="dishesList" class="dishes-list">
+                    <p class="empty-message">No dishes added yet. Be the first!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Share this link with your party guests! 🎊</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
